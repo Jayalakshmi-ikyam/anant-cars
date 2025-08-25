@@ -47,3 +47,6 @@ app.use('/api/updateCounterReceiptStatus', patchCounterReceiptstatusRoutes);
 app.listen(PORT, () => {
     console.log(`Backend server running on port ${PORT}`);
 });
+
+
+// Test route to verify server is running
